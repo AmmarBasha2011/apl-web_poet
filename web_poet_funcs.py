@@ -96,8 +96,6 @@ WEB_POET_FUNCS = {
     "ويب_بويت_ميكسينس_سيليكتور_شورتكوتس_ميكسين_كسباث": "web_poet.mixins.SelectorShortcutsMixin.xpath",
     "ويب_بويت_ميكسينس_ورل_شورتكوتس_ميكسين": "web_poet.mixins.UrlShortcutsMixin",
     "ويب_بويت_ميكسينس_ورل_شورتكوتس_ميكسين_ورلجوين": "web_poet.mixins.UrlShortcutsMixin.urljoin",
-    "ويب_بويت_هتمل_ميتاداتا_ميتا_ريفريش": "web_poet.html_metadata.MetaRefresh",
-    "ويب_بويت_هتمل_ميتاداتا_هتمل_ميتاداتا": "web_poet.html_metadata.HtmlMetadata",
     "ويب_بويت_وتيلس_اس_قائمة": "web_poet.utils.as_list",
     "ويب_بويت_وتيلس_جلب_جينيريك_بارام": "web_poet.utils.get_generic_param",
     "ويب_بويت_وتيلس_جلب_فق_كلاس_اسم": "web_poet.utils.get_fq_class_name",
@@ -123,7 +121,7 @@ WEB_POET_CONSTS = {
     "ويب_بويت_يكسيبتيونس_كور_TYPE_تشيكينج": "web_poet.exceptions.core.TYPE_CHECKING",
 }
 
-IMPORT_MODULES = ['web_poet', 'web_poet.annotated', 'web_poet.exceptions.core', 'web_poet.exceptions.http', 'web_poet.fields', 'web_poet.html_metadata', 'web_poet.mixins', 'web_poet.page_inputs.browser', 'web_poet.page_inputs.client', 'web_poet.page_inputs.http', 'web_poet.page_inputs.page_params', 'web_poet.page_inputs.response', 'web_poet.page_inputs.stats', 'web_poet.page_inputs.url', 'web_poet.pages', 'web_poet.rules', 'web_poet.serialization.api', 'web_poet.utils']
+IMPORT_MODULES = ["web_poet", "web_poet.annotated", "web_poet.exceptions.core", "web_poet.exceptions.http", "web_poet.fields", "web_poet.mixins", "web_poet.page_inputs.browser", "web_poet.page_inputs.client", "web_poet.page_inputs.http", "web_poet.page_inputs.page_params", "web_poet.page_inputs.response", "web_poet.page_inputs.stats", "web_poet.page_inputs.url", "web_poet.pages", "web_poet.rules", "web_poet.serialization.api", "web_poet.utils"]
 IMPORT_CHECK = r"(?<![\w.])(?:web_poet)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
