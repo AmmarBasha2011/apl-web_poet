@@ -24,7 +24,7 @@ pip install web-poet
 
 ## الكلمات اللي بتضيفها
 
-**109 عنصراً عربياً** (الدوال: 105، الثوابت: 4).
+**107 عنصراً عربياً** (الدوال: 103، الثوابت: 4).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -115,8 +115,6 @@ pip install web-poet
 | `ويب_بويت_ميكسينس_سيليكتور_شورتكوتس_ميكسين_كسباث` | `web_poet.mixins.SelectorShortcutsMixin.xpath` | دالة |
 | `ويب_بويت_ميكسينس_ورل_شورتكوتس_ميكسين` | `web_poet.mixins.UrlShortcutsMixin` | دالة |
 | `ويب_بويت_ميكسينس_ورل_شورتكوتس_ميكسين_ورلجوين` | `web_poet.mixins.UrlShortcutsMixin.urljoin` | دالة |
-| `ويب_بويت_هتمل_ميتاداتا_ميتا_ريفريش` | `web_poet.html_metadata.MetaRefresh` | دالة |
-| `ويب_بويت_هتمل_ميتاداتا_هتمل_ميتاداتا` | `web_poet.html_metadata.HtmlMetadata` | دالة |
 | `ويب_بويت_وتيلس_اس_قائمة` | `web_poet.utils.as_list` | دالة |
 | `ويب_بويت_وتيلس_جلب_جينيريك_بارام` | `web_poet.utils.get_generic_param` | دالة |
 | `ويب_بويت_وتيلس_جلب_فق_كلاس_اسم` | `web_poet.utils.get_fq_class_name` | دالة |
