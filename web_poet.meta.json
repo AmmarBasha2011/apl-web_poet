@@ -1,0 +1,34 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "ويب_بويت_هتمل_ميتاداتا_ميتا_ريفريش",
+   "path": "web_poet.html_metadata.MetaRefresh"
+  },
+  {
+   "name": "ويب_بويت_هتمل_ميتاداتا_هتمل_ميتاداتا",
+   "path": "web_poet.html_metadata.HtmlMetadata"
+  }
+ ],
+ "words_after": 107,
+ "funcs": 103,
+ "consts": 4,
+ "import_modules": [
+  "web_poet",
+  "web_poet.annotated",
+  "web_poet.exceptions.core",
+  "web_poet.exceptions.http",
+  "web_poet.fields",
+  "web_poet.mixins",
+  "web_poet.page_inputs.browser",
+  "web_poet.page_inputs.client",
+  "web_poet.page_inputs.http",
+  "web_poet.page_inputs.page_params",
+  "web_poet.page_inputs.response",
+  "web_poet.page_inputs.stats",
+  "web_poet.page_inputs.url",
+  "web_poet.pages",
+  "web_poet.rules",
+  "web_poet.serialization.api",
+  "web_poet.utils"
+ ]
+}
