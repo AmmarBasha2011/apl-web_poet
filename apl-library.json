@@ -1,20 +1,20 @@
 {
-  "name": "web_poet",
-  "package": "web-poet",
-  "version": "1.0.0",
-  "title": "مكتبة web_poet — مكتبة web_poet للغة APL للغة APL",
-  "description": "مكتبة web_poet للغة APL. كلمات عربية للغة APL تلف حزمة web_poet.",
-  "entry": "web_poet_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "web-poet"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "web_poet"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-web_poet"
+ "name": "web_poet",
+ "package": "web-poet",
+ "version": "1.0.0",
+ "title": "مكتبة web_poet للغة APL",
+ "description": "مكتبة web_poet للغة APL. كلمات عربية للغة APL تلف حزمة web_poet.",
+ "entry": "web_poet_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "web-poet"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "web_poet"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-web_poet"
 }
